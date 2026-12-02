@@ -126,6 +126,41 @@ input:focus{outline:none;border-color:var(--acc)}
 .stc h4{margin:0 0 8px;font-size:1.05rem}.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .stg div{background:var(--tile,transparent);border-radius:12px;padding:8px 6px;text-align:center}.stg b{display:block;font-size:1.25rem}.stg small{font-size:.72rem;color:var(--mute);font-weight:600}
 .sthead{display:flex;align-items:center;gap:12px;justify-content:center;font-weight:800;font-size:1.1rem}.sthead big{font-size:2.4rem}
+</style><style id="modefit">
+/* Mode menus: match the main-menu tiles. Each game keeps its own colour; buttons are white cards like the level bar. */
+#rushv{--g:#5b4cf0;--gd:#3a2db8}
+#whv{--g:#0fa3a3;--gd:#087575}
+#hmv{--g:#e4572e;--gd:#a83a19}
+#impv{--g:#d6336c;--gd:#9c1f4c}
+#rushv:not(.hide),#whv:not(.hide),#hmv:not(.hide),#impv:not(.hide){display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#rushv .which,#whv .which,#hmv .which,#impv .which{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 2px}
+#rushv .which:before,#whv .which:before,#hmv .which:before,#impv .which:before{content:"";width:12px;height:12px;border-radius:4px;background:var(--g);box-shadow:0 3px 0 var(--gd)}
+#rushv .mode,#whv .mode,#hmv .mode,#impv .mode{
+  background:var(--card);color:var(--ink);border:2px solid var(--line);box-shadow:0 6px 0 var(--line);
+  border-radius:22px;grid-template-columns:1fr;justify-items:center;align-content:center;text-align:center;
+  gap:8px;padding:16px 10px 14px;min-height:128px}
+#rushv .mode svg,#whv .mode svg,#hmv .mode svg,#impv .mode svg{
+  width:46px;height:46px;padding:7px;box-sizing:border-box;border-radius:14px;background:var(--g);box-shadow:0 3px 0 var(--gd)}
+#rushv .mode b,#whv .mode b,#hmv .mode b,#impv .mode b{font-size:1.12rem;line-height:1.15}
+#rushv .mode small,#whv .mode small,#hmv .mode small,#impv .mode small{font-size:.8rem;line-height:1.25;color:var(--mute);opacity:1}
+#rushv .mode:active,#whv .mode:active,#hmv .mode:active,#impv .mode:active{box-shadow:0 1px 0 var(--line)}
+/* first mode = the main one: full width, filled with the game colour, like its main-menu tile */
+#rushv .mode:nth-child(2),#whv .mode:nth-child(2),#hmv .mode:nth-child(2),#impv .mode:nth-child(2){
+  grid-column:1/-1;background:var(--g);color:#fff;border-color:transparent;box-shadow:0 7px 0 var(--gd);
+  grid-template-columns:46px 1fr;justify-items:start;text-align:start;gap:14px;padding:18px 20px;min-height:0}
+#rushv .mode:nth-child(2) svg,#whv .mode:nth-child(2) svg,#hmv .mode:nth-child(2) svg,#impv .mode:nth-child(2) svg{background:rgba(255,255,255,.18);box-shadow:none}
+#rushv .mode:nth-child(2) b,#whv .mode:nth-child(2) b,#hmv .mode:nth-child(2) b,#impv .mode:nth-child(2) b{font-size:1.3rem}
+#rushv .mode:nth-child(2) small,#whv .mode:nth-child(2) small,#hmv .mode:nth-child(2) small,#impv .mode:nth-child(2) small{color:#fff;opacity:.9;font-size:.9rem}
+#rushv .mode:nth-child(2):active,#whv .mode:nth-child(2):active,#hmv .mode:nth-child(2):active,#impv .mode:nth-child(2):active{box-shadow:0 1px 0 var(--gd)}
+/* an odd one out at the end gets the full row, laid out sideways */
+#rushv .mode:last-child:nth-child(odd):not(:nth-child(2)),#impv .mode:last-child:nth-child(odd):not(:nth-child(2)){
+  grid-column:1/-1;grid-template-columns:46px 1fr;justify-items:start;text-align:start;gap:14px;padding:14px 18px;min-height:0}
+/* Back: a real button, same style as the settings button */
+#back{background:var(--card);color:var(--ink);border:2px solid var(--line);box-shadow:0 5px 0 var(--line);
+  border-radius:16px;padding:10px 26px;font-weight:700;font-size:1rem;text-decoration:none;margin-top:6px}
+#back:active{transform:translateY(4px);box-shadow:0 1px 0 var(--line)}
+html.lr-bunker #rushv .mode svg,html.lr-bunker #whv .mode svg,html.lr-bunker #hmv .mode svg,html.lr-bunker #impv .mode svg{filter:saturate(.55)}
+html.lr-bunker #rushv .mode:nth-child(2),html.lr-bunker #whv .mode:nth-child(2),html.lr-bunker #hmv .mode:nth-child(2),html.lr-bunker #impv .mode:nth-child(2){filter:saturate(.55)}
 </style></head><body><span hidden><button id="langb" class="langb" aria-label="Language">עב</button></span>
 <span hidden><button id="musb" class="musb" aria-label="Music">🎵</button></span><button id="setb" class="lrsetb" aria-label="Settings">⚙️</button>
 <main>
