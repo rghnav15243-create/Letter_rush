@@ -340,6 +340,7 @@ header .ib:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)!impor
 #solo>.card:first-child{padding:14px 18px;border-radius:22px}
 #accs .ib{width:38px!important;height:38px!important;border-radius:12px!important;font-size:.9rem!important}
 #menu .card.stack:has(> #online.hide):has(> #menuMsg:empty){display:none}
+#mmReady[hidden]{display:none!important}
 </style></head><body><main>
 <header><h1 class="logo" aria-label="Letter Rush"><span>L</span><span>E</span><span>T</span><span class="r">T</span><span>E</span><span>R</span><span class="sp"></span><span>R</span><span>U</span><span class="r">S</span><span>H</span></h1><div style="display:flex;gap:8px"><button class="ib" id="helpb" aria-label="How to play">?</button><button class="ib" id="setb" aria-label="Settings">⚙️</button><span hidden><button id="musb" class="ib" aria-label="Music">🎵</button><button class="ib" id="snd" aria-label="Sound">🔊</button><button id="theme" aria-label="Light or dark">🌙</button></span></div></header>
 
@@ -3178,11 +3179,12 @@ async function mmEnter(x){
     show('game',false);show('wh',false);if(typeof whStop==='function')whStop();show('hm',false);if(typeof hmStop==='function')hmStop();show('mm');mMsg('');
     mode='match';
     Net.on('match',applyM);Net.watch(id);Net.heartbeat(id,5000,applyM,e=>mMsg(eMsg(e),true));
-    mView('mmready');const op=s.me===1?s.p2:s.p1;$('mmvs').textContent=(s.kind==='private'?'Friendly vs ':'Ranked vs ')+M.names[2-M.me]+(op.rating?' ('+op.rating+')':'');$('mmReady').disabled=false;
+    mView('mmready');const op=s.me===1?s.p2:s.p1;$('mmvs').textContent=(s.kind==='private'?'Friendly vs ':'Ranked vs ')+M.names[2-M.me]+(op.rating?' ('+op.rating+')':'');$('mmReady').disabled=false;$('mmReady').hidden=true;
     applyM(s);
+    if(M&&!M.ended&&s.status==='waiting_ready'&&!(s.me===1?s.p1_ready:s.p2_ready))$('mmReady').click();
   }catch(e){M=null;mMsg(eMsg(e),true);mView('mmlobby')}
 }
-$('mmReady').onclick=async()=>{$('mmReady').disabled=true;try{applyM(await Net.ready(M.id))}catch(e){mMsg(eMsg(e),true);$('mmReady').disabled=false}};
+$('mmReady').onclick=async()=>{$('mmReady').disabled=true;try{applyM(await Net.ready(M.id))}catch(e){mMsg(eMsg(e),true);$('mmReady').disabled=false;$('mmReady').hidden=false}};
 $('mmLeaveR').onclick=()=>mmLeave();
 function applyM(s){
   if(M&&M.ended&&s&&s.id===M.id){rematchUpdate(s);return}
@@ -3191,7 +3193,7 @@ function applyM(s){
     const why=s.end_reason==='ready_timeout'?'Opponent didn’t get ready':s.end_reason==='left'?'Opponent left':'Match cancelled';
     M.ended=true;clearTimers();Net.stop();mode=null;M=null;show('game',false);show('wh',false);if(typeof whStop==='function')whStop();show('hm',false);if(typeof hmStop==='function')hmStop();show('mm');mView('mmlobby');mMsg(why,true);return;
   }
-  if(s.status==='waiting_ready'){const mine=M.me===1?s.p1_ready:s.p2_ready;if(mine)$('mmvs').textContent='Waiting for '+M.names[2-M.me]+'…';return}
+  if(s.status==='waiting_ready'){const mine=M.me===1?s.p1_ready:s.p2_ready;if(mine&&!/…$/.test($('mmvs').textContent))$('mmvs').textContent+=' · '+tr('starting…','מתחילים…');return}
   if(s.game==='hm'||M.game==='hm'){hmApplyM(s);return}
   if(s.game==='wh'||M.game==='wh'){whApplyM(s);return}
   const my=M.me-1,op=1-my,c=[s.p1_crowns,s.p2_crowns];
