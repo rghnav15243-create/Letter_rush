@@ -309,7 +309,7 @@ b{font-weight:700}.card>b:first-child{font-size:1.2rem}
 .lrdef{animation:lrdefin .35s ease both}@keyframes lrdefin{from{opacity:0;transform:translateY(4px)}}
 
 /* ===== menus that match the home screen ===== */
-body{--g:#5b4cf0;--gd:#3a2db8}html[data-g="wh"] body{--acc:#0fa3a3;--g:#0fa3a3;--gd:#087575}html[data-g="hm"] body{--acc:#e4572e;--g:#e4572e;--gd:#a83a19}html[data-g="imp"] body{--acc:#d6336c;--g:#d6336c;--gd:#9c1f4c}
+body{--g:var(--acc,#5b4cf0);--gd:color-mix(in srgb,var(--g) 64%,#000)}html[data-g="wh"] body{--acc:#0fa3a3;--g:#0fa3a3;--gd:#087575}html[data-g="hm"] body{--acc:#e4572e;--g:#e4572e;--gd:#a83a19}html[data-g="imp"] body{--acc:#d6336c;--g:#d6336c;--gd:#9c1f4c}
 html.lr-bunker .lrm svg,html.lr-bunker .lrm:first-child{filter:saturate(.55)}
 header .ib{width:auto!important;min-width:46px;height:40px!important;padding:0 12px!important;border-radius:14px!important;border:2px solid var(--line)!important;background:var(--card)!important;box-shadow:0 4px 0 var(--line)!important;font-size:1.05rem!important;line-height:1}
 header .ib:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)!important}
