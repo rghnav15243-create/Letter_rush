@@ -307,6 +307,39 @@ b{font-weight:700}.card>b:first-child{font-size:1.2rem}
 .lrdefpop{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:9996;width:min(92vw,420px)}
 #hmhint{width:auto;margin:4px auto 0;padding:8px 18px;display:block}
 .lrdef{animation:lrdefin .35s ease both}@keyframes lrdefin{from{opacity:0;transform:translateY(4px)}}
+
+/* ===== menus that match the home screen ===== */
+body{--g:#5b4cf0;--gd:#3a2db8}html[data-g="wh"] body{--acc:#0fa3a3;--g:#0fa3a3;--gd:#087575}html[data-g="hm"] body{--acc:#e4572e;--g:#e4572e;--gd:#a83a19}html[data-g="imp"] body{--acc:#d6336c;--g:#d6336c;--gd:#9c1f4c}
+html.lr-bunker .lrm svg,html.lr-bunker .lrm:first-child{filter:saturate(.55)}
+header .ib{width:auto!important;min-width:46px;height:40px!important;padding:0 12px!important;border-radius:14px!important;border:2px solid var(--line)!important;background:var(--card)!important;box-shadow:0 4px 0 var(--line)!important;font-size:1.05rem!important;line-height:1}
+header .ib:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)!important}
+.lrm{display:grid!important;grid-template-columns:1fr;justify-items:center;align-content:center;gap:8px;width:100%;margin:0;min-height:128px;text-align:center;padding:16px 10px 14px!important;border:2px solid var(--line)!important;border-radius:22px!important;background:var(--card)!important;color:var(--ink)!important;box-shadow:0 6px 0 var(--line)!important;font:inherit;cursor:pointer;animation:lrmin .5s var(--spring) both;transition:transform .1s,box-shadow .1s}
+.lrm svg{width:46px;height:46px;padding:7px;box-sizing:border-box;border-radius:14px;background:var(--g);box-shadow:0 3px 0 var(--gd)}
+.lrm>span{display:block;min-width:0}
+.lrm b{display:block;font-size:1.12rem;font-weight:700;line-height:1.15}
+.lrm small{display:block;margin-top:3px;font-size:.8rem;font-weight:500;line-height:1.25;color:var(--mute)}
+.lrm em{align-self:center;justify-self:center;font-style:normal;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px;white-space:nowrap;background:color-mix(in srgb,var(--g) 14%,transparent);color:var(--g)}
+.lrm:active{transform:translateY(5px)!important;box-shadow:0 1px 0 var(--line)!important}
+/* the main mode: full width, filled with the game colour, like its home-screen tile */
+.lrm:first-child{grid-column:1/-1;grid-template-columns:46px minmax(0,1fr) auto;justify-items:start;text-align:start;gap:14px;min-height:0;padding:18px 20px!important;background:var(--g)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 7px 0 var(--gd)!important}
+.lrm:first-child svg{background:rgba(255,255,255,.18);box-shadow:none}
+.lrm:first-child b{font-size:1.3rem}.lrm:first-child small{color:#fff;opacity:.9;font-size:.9rem}
+.lrm:first-child em{background:rgba(255,255,255,.22);color:#fff}
+.lrm:first-child:active{box-shadow:0 1px 0 var(--gd)!important}
+/* after the main mode the cards pair up; one left over at the end gets the full row, laid out sideways */
+.lrm:last-child:nth-child(even):not(:first-child){grid-column:1/-1;grid-template-columns:46px minmax(0,1fr) auto;justify-items:start;text-align:start;gap:14px;min-height:0;padding:14px 18px!important}
+.lrm:nth-child(2){animation-delay:.06s}.lrm:nth-child(3){animation-delay:.12s}.lrm:nth-child(4){animation-delay:.18s}
+@keyframes lrmin{0%{opacity:0;transform:translateY(24px) scale(.95)}100%{opacity:1;transform:none}}
+#modes,.lrcards{display:grid!important;grid-template-columns:1fr 1fr;gap:12px}
+.lrcards{margin:4px 0}
+/* Back: a real button, like the home screen's */
+.links>button[id$="back" i],.links>button#whmenu{display:inline-block;width:auto;margin-top:6px;padding:10px 26px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);box-shadow:0 5px 0 var(--line);font-weight:700;font-size:1rem;text-decoration:none}
+.links>button[id$="back" i]:active,.links>button#whmenu:active{transform:translateY(4px);box-shadow:0 1px 0 var(--line)}
+#whpre.lrsolo,#hmpre.lrsolo{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.lrsolo>b{display:block;text-align:center;font-size:1.35rem;margin:2px 0 4px}
+#solo>.card:first-child{padding:14px 18px;border-radius:22px}
+#accs .ib{width:38px!important;height:38px!important;border-radius:12px!important;font-size:.9rem!important}
+#menu .card.stack:has(> #online.hide):has(> #menuMsg:empty){display:none}
 </style></head><body><main>
 <header><h1 class="logo" aria-label="Letter Rush"><span>L</span><span>E</span><span>T</span><span class="r">T</span><span>E</span><span>R</span><span class="sp"></span><span>R</span><span>U</span><span class="r">S</span><span>H</span></h1><div style="display:flex;gap:8px"><button class="ib" id="helpb" aria-label="How to play">?</button><button class="ib" id="setb" aria-label="Settings">⚙️</button><span hidden><button id="musb" class="ib" aria-label="Music">🎵</button><button class="ib" id="snd" aria-label="Sound">🔊</button><button id="theme" aria-label="Light or dark">🌙</button></span></div></header>
 
@@ -444,7 +477,13 @@ b{font-weight:700}.card>b:first-child{font-size:1.2rem}
   <div class="links"><button id="quit">Leave match</button></div>
 </section>
 </main>
-<script>try{if(localStorage.getItem('lr-lang')===null&&/^(he|iw)\b/i.test(navigator.language||''))localStorage.setItem('lr-lang','he')}catch(e){}
+<script>var LRM_ICON={
+  classic:'<svg viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="30" width="9" height="13" rx="3" fill="#fff"/><rect x="21.5" y="21" width="9" height="22" rx="3" fill="#fff" opacity=".8"/><rect x="34" y="10" width="9" height="33" rx="3" fill="#fff" opacity=".55"/><path d="M6 46h40" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
+  blitz:'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="21" fill="#fff" opacity=".25"/><path d="M29.5 6 13 29.5h11.5L21.5 46 39 21.5H27.5z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>',
+  daily:'<svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="11" width="36" height="34" rx="7" fill="#fff" opacity=".25"/><rect x="8" y="11" width="36" height="34" rx="7" fill="none" stroke="#fff" stroke-width="4"/><path d="M8 21h36M17 6v9M35 6v9" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="26" cy="33" r="5" fill="#fff"/></svg>',
+  zen:'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="21" fill="#fff" opacity=".25"/><path d="M26 26C22 20 19.5 18 15.5 18a8 8 0 0 0 0 16c4 0 6.5-2 10.5-8s6.5-8 10.5-8a8 8 0 0 1 0 16c-4 0-6.5-2-10.5-8z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg>'
+};
+try{if(localStorage.getItem('lr-lang')===null&&/^(he|iw)\b/i.test(navigator.language||''))localStorage.setItem('lr-lang','he')}catch(e){}
 (function(){var m=location.hash.match(/^#(?:join|imp)=[A-Za-z0-9]{5}(?:&l=(he|en))?/);if(m&&m[1]){try{localStorage.setItem('lr-lang',m[1])}catch(e){}}
 var he=false;try{he=localStorage.getItem('lr-lang')==='he'}catch(e){}if(he)document.write('<script src="he_dict.js" charset="utf-8"><\/script>')})()</script>
 <script>
@@ -3264,10 +3303,10 @@ function soloMenu(){
   THEMES.forEach((t,i)=>{const b=document.createElement('button'),ok=L>=t.lv;b.className='ib';b.style.background=t.c;b.textContent=ok?'':'🔒';b.title=ok?t.n:'Unlocks at level '+t.lv;b.style.outline=i===accIdx?'3px solid var(--ink)':'none';b.onclick=()=>{if(!ok)return;accIdx=i;sv('lr-acc',i);applyAccent();soloMenu()};A.appendChild(b)});
   const M=$('modes');M.innerHTML='';
   MODES.forEach(([k,t,d])=>{
-    const b=document.createElement('button');b.className='chip mode';
+    const b=document.createElement('button');b.className='lrm m-'+k;
     let ex='🏆 '+(+st('lr-b-'+k)||0);
     if(k==='daily'){const r=JSON.parse(st('lr-d-'+utc())||'null');ex=r?'Done today · '+r.r.filter(x=>x).length+'/5':'🔥 '+dailyStreak()+' day streak'}
-    b.innerHTML='<b>'+t+'</b><span>'+d+'</span><span>'+ex+'</span>';
+    b.innerHTML=LRM_ICON[k]+'<span><b>'+t+'</b><small>'+d+'</small></span><em>'+ex+'</em>';
     b.onclick=()=>soloStart(k);M.appendChild(b);
   });
   if(!st('lr-seen'))show('howbox');
@@ -5308,5 +5347,27 @@ const DEFN=(()=>{
   next();
 })();
 
+</script>
+<script>
+/* ===== menus that match the home screen ===== */
+(function(){
+  // each game in its home-screen color
+  const g=/^(match-)?wh/.test(MODE)?'wh':/^(match-)?hm/.test(MODE)?'hm':/^imp/.test(MODE)?'imp':'';
+  if(g)document.documentElement.dataset.g=g;
+  // Word Hunt and Hangman solo: Classic / Blitz / Zen as cards; tapping one starts it
+  const bestOf=(game,k)=>+st(game==='wh'?(k==='classic'?'lr-wh-best':'lr-wh-best-'+k):(k==='classic'?'lr-hm-best':'lr-hm-best-'+k))||0;
+  window.smChips=function(game,where,cur,set){
+    let c=document.getElementById(game+'smc');if(!c){c=document.createElement('div');c.id=game+'smc';where.after(c)}
+    c.className='lrcards';
+    c.innerHTML=SMN().map(([k,n])=>'<button data-k="'+k+'" class="lrm m-'+k+'">'+LRM_ICON[k]+'<span><b>'+n+'</b><small>'+SMD[game][k]+'</small></span><em>🏆 '+fmtN(bestOf(game,k))+'</em></button>').join('');
+    c.querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.k);try{SFX.play('select')}catch(e){}$(game+'start').click()});
+    c.classList.remove('hide');return c;
+  };
+  const wrap=(name,after)=>{const f=window[name];if(typeof f!=='function')return;window[name]=function(){const r=f.apply(this,arguments);try{after.apply(this,arguments)}catch(e){}return r}};
+  const pre=(game,title)=>function(kind){const solo=kind==='solo';$(game+'pi').classList.toggle('hide',solo);$(game+'start').classList.toggle('hide',solo);$(game+'pre').classList.toggle('lrsolo',solo);if(solo)$(game+'pt').textContent=title()};
+  wrap('whOpen',pre('wh',()=>tr('Word Hunt','ציד מילים')));
+  wrap('hmOpen',pre('hm',()=>tr('Hangman','איש תלוי')));
+  if(MODE==='wh-solo')whOpen('solo');if(MODE==='hm-solo')hmOpen('solo');
+})();
 </script>
 </body></html>
