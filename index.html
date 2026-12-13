@@ -218,7 +218,7 @@ const SFX=(()=>{
      a small room reverb, and background music (two chiptune loops) that can be switched off. */
   let ac=null,master=null,fx=null,musBus=null,noiseBuf=null;
   const muted=()=>{try{if(typeof snd!=='undefined')return !snd}catch(e){}try{return localStorage.getItem('lr-snd')==='0'}catch(e){return false}};
-  const musicOn=()=>{try{return localStorage.getItem('lr-music')!=='0'}catch(e){return true}};
+  const musicOn=()=>false;   // background music removed
   function ctx(){
     if(ac)return ac;
     const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;
@@ -2970,7 +2970,7 @@ function lab(){
   try{if(JSON.parse(localStorage.getItem('lr-achf')||'{}').cover&&!LOOKS.some(function(l){return l[0]==='bunker'}))LOOKS.push(['bunker','🧱',T('Bunker','בונקר'),T('Concrete and hazard stripes. You found cover.','בטון ופסי אזהרה. מצאתם מחסה.')])}catch(e){}
   $('labt').textContent='🔓 '+T('Secret Lab','המעבדה הסודית');$('labsum').textContent=T('You found it. These looks work everywhere in the app.','מצאתם! המראות האלה עובדים בכל האפליקציה.');
   $('lablist').innerHTML=LOOKS.map(function(l){var on=st('lr-look-'+l[0])==='1';return '<button class="labt'+(on?' on':'')+'" data-k="'+l[0]+'"><span>'+l[1]+' '+l[2]+'<br><small style="font-weight:600;opacity:.7">'+l[3]+'</small></span><em>'+(on?T('On','פועל'):T('Off','כבוי'))+'</em></button>'}).join('')+
-    '<div class="tr on" style="display:block"><b>'+T('Credits','קרדיטים')+'</b><small>'+T('Letter Rush · 4 games · 2 languages · made with a lot of coffee. Hebrew words: Hspell (AGPL). Music: Juhani Junkala, Chiptune Adventures (CC0). Thanks for playing!','מרוץ אותיות · 4 משחקים · 2 שפות · נבנה עם הרבה קפה. מילים בעברית: Hspell (AGPL). מוזיקה: Juhani Junkala, Chiptune Adventures (CC0). תודה ששיחקתם!')+'</small></div>';
+    '<div class="tr on" style="display:block"><b>'+T('Credits','קרדיטים')+'</b><small>'+T('Letter Rush · 4 games · 2 languages · made with a lot of coffee. Hebrew words: Hspell (AGPL). Thanks for playing!','מרוץ אותיות · 4 משחקים · 2 שפות · נבנה עם הרבה קפה. מילים בעברית: Hspell (AGPL). תודה ששיחקתם!')+'</small></div>';
   document.querySelectorAll('#lablist .labt').forEach(function(b){b.onclick=function(){var k='lr-look-'+b.dataset.k;sv(k,st(k)==='1'?'0':'1');ACH.looks();try{SFX.play('crown')}catch(e){}lab()}});
 }
 window.lrOpenLab=function(){lab();view('labv')};
@@ -3180,7 +3180,6 @@ hud2();setInterval(hud2,2000);
     try{Object.defineProperty(navigator,'vibrate',{value:vib,configurable:true,writable:true})}catch(e){try{navigator.vibrate=vib}catch(_){}}
   })();
   var ROWS=[
-    {k:'music',ic:'🎵',en:'Music',he:'מוזיקה',on:musicOn,flip:function(){var b=$('musb');if(b)b.click();else{try{SFX.music(!musicOn())}catch(e){}}}},
     {k:'sound',ic:'🔊',en:'Sound effects',he:'אפקטים קוליים',on:soundOn,flip:function(){var b=$('snd');if(b)b.click();else s('lr-snd',soundOn()?'0':'1')}},
     {k:'vib',ic:'📳',en:'Vibration',he:'רטט',on:function(){return g('lr-vib')!=='0'},flip:function(){var on=g('lr-vib')!=='0';s('lr-vib',on?'0':'1');if(!on)navigator.vibrate([40,60,40])}},
     {k:'dark',ic:'🌙',en:'Dark mode',he:'מצב כהה',on:dark,flip:function(){var b=$('theme');if(b){b.click();return}

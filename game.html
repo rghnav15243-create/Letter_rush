@@ -4386,7 +4386,7 @@ const SFX=(()=>{
      a small room reverb, and background music (two chiptune loops) that can be switched off. */
   let ac=null,master=null,fx=null,musBus=null,noiseBuf=null;
   const muted=()=>{try{if(typeof snd!=='undefined')return !snd}catch(e){}try{return localStorage.getItem('lr-snd')==='0'}catch(e){return false}};
-  const musicOn=()=>{try{return localStorage.getItem('lr-music')!=='0'}catch(e){return true}};
+  const musicOn=()=>false;   // background music removed
   function ctx(){
     if(ac)return ac;
     const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;
@@ -5107,7 +5107,6 @@ const DEFN=(()=>{
     try{Object.defineProperty(navigator,'vibrate',{value:vib,configurable:true,writable:true})}catch(e){try{navigator.vibrate=vib}catch(_){}}
   })();
   var ROWS=[
-    {k:'music',ic:'🎵',en:'Music',he:'מוזיקה',on:musicOn,flip:function(){var b=$('musb');if(b)b.click();else{try{SFX.music(!musicOn())}catch(e){}}}},
     {k:'sound',ic:'🔊',en:'Sound effects',he:'אפקטים קוליים',on:soundOn,flip:function(){var b=$('snd');if(b)b.click();else s('lr-snd',soundOn()?'0':'1')}},
     {k:'vib',ic:'📳',en:'Vibration',he:'רטט',on:function(){return g('lr-vib')!=='0'},flip:function(){var on=g('lr-vib')!=='0';s('lr-vib',on?'0':'1');if(!on)navigator.vibrate([40,60,40])}},
     {k:'dark',ic:'🌙',en:'Dark mode',he:'מצב כהה',on:dark,flip:function(){var b=$('theme');if(b){b.click();return}
