@@ -1,11 +1,11 @@
 {
- "web": 114,
+ "web": 115,
  "minApk": 18,
  "apk": 21,
  "apkUrl": "LetterRush.apk",
  "files": {
-  "launcher.html": "acd1fddb166acca02cbdbbd2952b082effb69f003eb9f95739086cd0809f8e50",
-  "game.html": "f5cf6ff2c905cedc7c91508de4d57048c0522509626644728ef67d6003ac6071",
+  "launcher.html": "d0194d4ca2f522864e893b64e2a902a98233027b67dcc2b9690007987a5159e4",
+  "game.html": "d4ff3339c146b6c2ee512a98fa3143efda8d7a5db1c1575af1464d3fc65a186d",
   "he_dict.js": "dd83761bd0ee2fc5848e5223f88f622a3f257fb43ed4aecd183429eb17714611"
  }
 }

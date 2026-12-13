@@ -4796,7 +4796,7 @@ const SFX=(()=>{
   }
   function unlock(id){
     var g=got();if(g[id])return false;var a=DEF.filter(function(x){return x.id===id})[0];if(!a)return false;
-    g[id]=Date.now();S('lr-ach',JSON.stringify(g));addXp(50);toast(a);return true;
+    g[id]=Date.now();S('lr-ach',JSON.stringify(g));addXp(50);if(window.Android)toast(a);return true;   // the achievement popup shows in the app only, not on the website
   }
   function check(){var g=got();DEF.forEach(function(a){if(!g[a.id]){var ok=false;try{ok=a.test()}catch(e){}if(ok)unlock(a.id)}})}
   function mark(f){var x=F();if(!x[f]){x[f]=1;S('lr-achf',JSON.stringify(x))}check()}
