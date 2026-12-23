@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.letterrush.game'
+  compileSdk 36
+  defaultConfig { applicationId 'com.letterrush.game'; minSdk 23; targetSdk 36; versionCode 30; versionName '2.0' }
+  buildTypes { release { minifyEnabled false } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  androidResources { noCompress 'html', 'js' }
+  lint { checkReleaseBuilds true; abortOnError true }
+}
+dependencies { implementation 'com.android.billingclient:billing:8.0.0' }

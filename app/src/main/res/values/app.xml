@@ -1,0 +1,1 @@
+<resources><string name="app_name">Letter Rush</string><style name="App" parent="android:Theme.DeviceDefault.NoActionBar"><item name="android:windowBackground">#eef0ff</item></style><color name="icon_bg">#5b4cf0</color></resources>
