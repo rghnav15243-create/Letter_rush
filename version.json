@@ -1,11 +1,13 @@
 {
- "web": 115,
+ "web": 116,
  "minApk": 18,
  "apk": 21,
  "apkUrl": "LetterRush.apk",
  "files": {
-  "launcher.html": "d0194d4ca2f522864e893b64e2a902a98233027b67dcc2b9690007987a5159e4",
-  "game.html": "d4ff3339c146b6c2ee512a98fa3143efda8d7a5db1c1575af1464d3fc65a186d",
-  "he_dict.js": "dd83761bd0ee2fc5848e5223f88f622a3f257fb43ed4aecd183429eb17714611"
+  "launcher.html": "27b4b7e0a7fb990376f9a431d8611ca98f151ae8872ffad73c4cb3d98f560b22",
+  "game.html": "a4e3297edec3323bf731cc80e195f4f7625c2398f170c1959ab1e9aaec249e81",
+  "he_dict.js": "dd83761bd0ee2fc5848e5223f88f622a3f257fb43ed4aecd183429eb17714611",
+  "music_menu.js": "7f1b0723735f005805dcca238f2b72405e9b925d80af90f2a11e89138fa4c880",
+  "music_game.js": "f78f1ed5049a3f9b3a855f5acb459f8f78c99e2571d4147176fca1e494bb6b16"
  }
 }
