@@ -3,7 +3,7 @@
 mkdir -p shots; P=com.letterrush.game
 shot(){ adb exec-out screencap -p > shots/$1.png; }
 adb install -r app/build/outputs/apk/debug/app-debug.apk | tee shots/install.txt
-adb logcat -c
+adb logcat -c; adb shell settings put global hide_error_dialogs 1; sleep 20
 adb shell am start -W -n $P/.MainActivity | tee shots/start.txt; sleep 14; shot 1-home
 read W H < <(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1 | tr x ' ')
 adb shell input tap $((W*88/100)) $((H*8/100)); sleep 7; shot 2-coins
