@@ -97,7 +97,7 @@ input:focus{outline:none;border-color:var(--acc)}
 .bgl{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .bgl span{position:absolute;bottom:-70px;font-weight:800;color:var(--ink);opacity:.06;animation:fly linear infinite}
 @keyframes fly{to{transform:translateY(-120vh) rotate(200deg)}}
-@media (prefers-reduced-motion:reduce){.bgl,.game svg{animation:none!important;display:none}}
+@media (prefers-reduced-motion:reduce){.game svg{animation:none!important}.bgl{animation:none!important;display:none}}
 .lvl{display:flex;gap:8px;margin:0 0 12px;animation:rise .6s var(--spring) .6s both}
 .lvlb{flex:1;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:start;padding:8px 14px;border-radius:16px;
   background:var(--card);color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line);font-size:.95rem;animation:none}
@@ -3212,7 +3212,7 @@ b.onclick=function(e){e.stopPropagation();SFX.music(!SFX.musicOn());draw()};draw
   setTimeout(refresh,1200);
 
   /* game.html#store and game.html#delete: opened from the menu and from Settings */
-  setTimeout(function(){
+  function special(){   // after every other script, so this page's own Back action is the one that counts
     var m=(location.hash||'').slice(1);if((m!=='store'&&m!=='delete')||!hasNet())return;
     ['menu','online','local','game','solo','mm'].forEach(function(x){var e=document.getElementById(x);if(e)e.classList.add('hide')});
     var home=function(){location.href='launcher.html'},prev=window.lrBackGo;window.lrBackGo=function(){home();return 'ok'};
@@ -3222,7 +3222,8 @@ b.onclick=function(e){e.stopPropagation();SFX.music(!SFX.musicOn());draw()};draw
         try{if(signed()){await ensure();await Net.rpc('delete_account');await Net.signOut()}try{localStorage.clear()}catch(e){}toast(T('Account deleted','החשבון נמחק'));setTimeout(home,1300)}
         catch(e){toast(/signed_out/.test(e.message)?T('No account on this phone','אין חשבון בטלפון הזה'):T('No connection. Nothing was deleted.','אין חיבור. שום דבר לא נמחק.'));setTimeout(home,1900)}
       },home);
-  },0);
+  }
+  if(document.readyState==='complete')special();else window.addEventListener('load',special);
 })();
 
 </script>
