@@ -1,0 +1,200 @@
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{5470ee9 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{702876e com.android.internal.emulation.pixel_6_pro/10018} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{e6b5e0f com.android.internal.emulation.pixel_7_pro/10004} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8f9ce9c com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7f8b0a5 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f53ac7a com.android.internal.emulation.pixel_4a/10011} BLOCKED
+12-23 07:00:12.532   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{589cc2b com.android.internal.emulation.pixel_6a/10023} BLOCKED
+12-23 07:00:12.533   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c233888 com.android.internal.emulation.pixel_7a/10033} BLOCKED
+12-23 07:00:12.533   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{768b221 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-23 07:00:12.533   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{4601646 com.google.android.hotspot2.osulogin/10177} BLOCKED
+12-23 07:00:12.534   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3d70007 com.android.simappdialog/10112} BLOCKED
+12-23 07:00:12.534   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f75534 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-23 07:00:12.534   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f7d4f5d com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-23 07:00:12.534   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{57750d2 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-23 07:00:12.535   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c33801c com.android.camera2/10148} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{2d995a3 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{14e90a0 com.google.android.deskclock/10152} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{a448459 com.android.internal.systemui.navbar.twobutton/10020} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{555a81e com.google.android.as/10124} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{49e4425 com.google.android.gm/10141} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3e5e8ff com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{a1c16cc com.android.systemui.emulation.pixel_3/10015} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ab00d15 com.android.systemui.emulation.pixel_4/10037} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{430282a com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f3a161b com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{259d3b8 com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7116591 com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{e809cf6 com.android.nfc.auto_generated_rro_product__/10027} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8d9f8f7 com.android.printspooler/10102} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{4b47364 com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f55c9cd com.google.android.connectivity.resources.goldfish.overlay/10079} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c919282 com.android.dreams.basic/10105} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{72b2d93 com.google.android.networkstack.tethering.emulator/10022} BLOCKED
+12-23 07:00:12.536   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7f761d0 com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b0235c9 com.google.android.as.oss/10122} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{eca54ce com.android.traceur.auto_generated_rro_product__/10005} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{9c479fa com.google.android.devicelockcontroller/10183} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{72e4bab com.google.android.dialer/10128} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7510fef com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{238cafc com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{aef6585 com.android.internal.emulation.pixel_5/10012} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{2baefda com.android.internal.emulation.pixel_6/10038} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b48bc0b com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{2c59ae8 com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ac5d501 com.google.android.captiveportallogin/10115} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ce82fa6 com.android.musicfx/10088} BLOCKED
+12-23 07:00:12.537   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{dc50de7 com.google.android.apps.docs/10155} BLOCKED
+12-23 07:00:12.538   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f66b439 com.google.android.apps.maps/10154} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ecd7d94 com.google.android.modulemetadata/10146} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{e39c03d com.google.android.markup/10135} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{357a032 com.android.providers.settings.auto_generated_rro_vendor__/10080} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b068208 com.google.android.rkpdapp/10185} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{793fda1 com.google.android.contacts/10153} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7caa183 com.android.server.telecom.auto_generated_rro_product__/10032} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ccedf00 com.google.android.overlay.googleconfig/10055} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{6072339 com.android.chrome/10150} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{4db8d7e com.android.bips.auto_generated_rro_product__/10035} BLOCKED
+12-23 07:00:12.539   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{40bd2df com.google.android.apps.customization.pixel/10144} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ac2eb2c com.google.android.tag/10083} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8adb9f5 com.google.android.overlay.permissioncontroller/10003} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{5cf5a2d com.google.android.partnersetup/10125} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{91f038a com.google.android.apps.wallpaper.nexus/10142} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c04bdfb com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b098e18 com.google.android.nearby.halfsheet/10189} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{aed0071 com.android.theme.font.notoserifsource/10066} BLOCKED
+12-23 07:00:12.541   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{571ce56 com.google.android.safetycenter.resources/10186} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ad73ed7 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{41573c4 com.android.internal.systemui.navbar.transparent/10029} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{40032ad com.google.android.connectivity.resources/10188} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{25479e2 com.android.providers.contacts.auto_generated_rro_product__/10019} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{1e6f173 com.google.android.feedback/10162} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ed80830 com.google.android.printservice.recommendation/10110} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{99a4ca9 com.google.android.apps.photos/10140} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{5264ff6 com.google.android.calendar/10145} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{dc4522e com.google.android.documentsui/10098} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b3531cf com.android.systemui.emulation.pixel_3a_xl/10021} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{fed775c com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{fa20a65 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{647633a com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{57d1beb com.google.mainline.telemetry/10151} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{788ad48 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7ade7e1 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ab87906 com.android.wallpaper.livepicker/10090} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{60f8bc7 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{41f55f4 com.android.phone.auto_generated_rro_vendor__/10081} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c40211d com.google.mainline.adservices/10137} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ad31f92 com.android.imsserviceentitlement/10117} BLOCKED
+12-23 07:00:12.542   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c6f1d63 com.google.android.healthconnect.controller/10170} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3d5dd60 com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3c2b219 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{47fa2de com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3ac2cbf com.android.internal.emulation.pixel_fold/10006} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{ab6f8c com.android.bookmarkprovider/10116} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{74356d5 com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{9df0eea com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{d80d5db com.android.systemui.emulation.pixel_3a/10013} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{365f878 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8ef8b51 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c172fb6 com.android.systemui.emulation.pixel_7a/10017} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{9336ca5 com.google.android.settings.intelligence/10118} BLOCKED
+12-23 07:00:12.543   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{7fa75d9 com.google.android.projection.gearhead/10123} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{32cf4b7 com.google.android.uwb.resources/10184} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{aed0156 com.android.cts.ctsshim/10191} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{93e2424 com.google.android.wifi.resources/10176} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{6508b8d com.google.android.wifi.dialog/10178} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{6de9142 com.google.android.apps.wallpaper/10161} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8122553 com.google.android.odad/10121} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{84b5e90 com.android.settings.auto_generated_rro_product__/10028} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{2475389 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{cd03bc6 com.google.android.apps.youtube.music/10156} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{8c87f8e com.android.bluetoothmidiservice/10107} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{a0fc3af com.android.storagemanager.auto_generated_rro_product__/10026} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{d0f5b0 com.google.android.cellbroadcastreceiver/10175} BLOCKED
+12-23 07:00:12.544   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{eafd3bc com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-23 07:00:12.551   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{2c89f45 android.auto_generated_rro_product__/10069} BLOCKED
+12-23 07:00:12.552   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{451069a com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-23 07:00:12.552   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{9f46c29 com.google.android.inputmethod.latin/10143} BLOCKED
+12-23 07:00:12.552   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b9eebcb android.auto_generated_rro_vendor__/10075} BLOCKED
+12-23 07:00:12.552   518  1814 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{e58eac1 com.google.android.apps.restore/10120} BLOCKED
+12-23 07:00:12.589  4491  4525 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.letterrush.game/app_webview/variations_seed_new"
+12-23 07:00:12.590  4491  4525 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.letterrush.game/app_webview/variations_seed"
+12-23 07:00:12.705   518   547 I ActivityManager: Start proc 4532:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.letterrush.game/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 07:00:12.738  4532  4532 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-23 07:00:12.748  4491  4536 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-23 07:00:12.749  4491  4536 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/com.letterrush.game/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-23 07:00:12.749  4491  4536 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-23 07:00:12.788   518  2437 D ConnectivityService: requestNetwork for uid/pid:10192/4491 activeRequest: null callbackRequest: 110 [NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.letterrush.game UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-23 07:00:12.789   518   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.letterrush.game UnderlyingNetworks: Null] ]
+12-23 07:00:12.789   518   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.letterrush.game UnderlyingNetworks: Null] ]
+12-23 07:00:12.789   518   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.letterrush.game UnderlyingNetworks: Null] ]
+12-23 07:00:12.789   518   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.letterrush.game UnderlyingNetworks: Null] ]
+12-23 07:00:12.932   518   547 I ActivityManager: Start proc 4586:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-23 07:00:13.011   518  1255 D CoreBackPreview: Window{78279dd u0 com.letterrush.game/com.letterrush.game.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cf6bed6, mPriority=0, mIsAnimationCallback=false}
+12-23 07:00:13.353   518   535 W ziparchive: Unable to open '/data/app/~~kNzpOYdfPgrAKEJaTZAFBA==/com.letterrush.game-9raGwdEt20qScxQeEoLwpA==/base.dm': No such file or directory
+12-23 07:00:13.370   518   535 I ActivityTaskManager: Displayed com.letterrush.game/.MainActivity for user 0: +1s716ms
+12-23 07:00:13.379   518  2467 W InputManager-JNI: Input channel object '7cd39e1 Splash Screen com.letterrush.game (client)' was disposed without first being removed with the input manager!
+12-23 07:00:13.381   518   746 D CoreBackPreview: Window{7cd39e1 u0 Splash Screen com.letterrush.game EXITING}: Setting back callback null
+12-23 07:00:13.413   518  2430 I ImeTracker: com.letterrush.game:4101e144: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-23 07:00:13.413   518  2430 I ImeTracker: com.letterrush.game:4101e144: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 07:00:13.494   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{d4d6227 com.google.android.youtube/10139} BLOCKED
+12-23 07:00:13.494   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{a9950ed com.google.android.apps.messaging/10129} BLOCKED
+12-23 07:00:13.494   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{555a81e com.google.android.as/10124} BLOCKED
+12-23 07:00:13.494   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f66b439 com.google.android.apps.maps/10154} BLOCKED
+12-23 07:00:13.494   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{b1898c1 com.google.android.contacts/10153} BLOCKED
+12-23 07:00:13.499  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.letterrush.game fieldId=0 fieldName=null extras=null}, false)
+12-23 07:00:13.513  4586  4615 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-23 07:00:15.370  4532  4561 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-23 07:00:22.817   518   589 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{629464d com.google.android.settings.intelligence/10118} BLOCKED
+12-23 07:00:22.897  1057  1075 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datausage.BillingCyclePreferenceController
+12-23 07:00:23.601   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{73d6833 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-23 07:00:23.601   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{55717f0 com.google.android.apps.messaging/10129} BLOCKED
+12-23 07:00:23.601   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{3008169 com.google.android.contacts/10153} BLOCKED
+12-23 07:00:26.408  4192  5013 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@c624440
+12-23 07:00:28.895  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.letterrush.game fieldId=0 fieldName=null extras=null}, false)
+12-23 07:00:29.959  4491  5118 W BillingClient: Reconnection failed with result: 3
+12-23 07:00:29.969  4532  4561 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-23 07:00:30.960  4491  5118 W BillingClient: There was an exception while unbinding service!
+12-23 07:00:30.960  4491  5118 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbf@f95e2b0
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaV(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaU(com.android.billingclient:billing@@8.0.0:10)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzq(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.zzu.zza(Unknown Source:4)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.google.android.gms.internal.play_billing.zzu.zza(com.android.billingclient:billing@@8.0.0:4)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzar(com.android.billingclient:billing@@8.0.0:4)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaX(com.android.billingclient:billing@@8.0.0:5)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzs(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at com.android.billingclient.api.zzal.call(Unknown Source:6)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-23 07:00:30.960  4491  5118 W BillingClient: 	at java.lang.Thread.run(Thread.java:1012)
+12-23 07:00:30.962  4491  5118 W BillingClient: Reconnection failed with result: 3
+12-23 07:00:32.963  4491  5118 W BillingClient: There was an exception while unbinding service!
+12-23 07:00:32.963  4491  5118 W BillingClient: java.lang.IllegalArgumentException: Service not registered: com.android.billingclient.api.zzbf@613f0ae
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at android.app.LoadedApk.forgetServiceDispatcher(LoadedApk.java:2001)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at android.app.ContextImpl.unbindService(ContextImpl.java:2168)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at android.content.ContextWrapper.unbindService(ContextWrapper.java:923)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaV(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaU(com.android.billingclient:billing@@8.0.0:10)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzq(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.zzu.zza(Unknown Source:4)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.google.android.gms.internal.play_billing.zzu.zza(com.android.billingclient:billing@@8.0.0:4)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzar(com.android.billingclient:billing@@8.0.0:4)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzaX(com.android.billingclient:billing@@8.0.0:5)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.BillingClientImpl.zzs(com.android.billingclient:billing@@8.0.0:1)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at com.android.billingclient.api.zzal.call(Unknown Source:6)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-23 07:00:32.963  4491  5118 W BillingClient: 	at java.lang.Thread.run(Thread.java:1012)
+12-23 07:00:32.964  4491  5118 W BillingClient: Reconnection failed with result: 3
+12-23 07:00:32.964  4491  5118 W BillingClient: Max retries reached.
+12-23 07:00:33.864   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c0535e7 com.google.android.as/10124} BLOCKED
+12-23 07:00:33.864   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{c4e8594 com.google.android.contacts/10153} BLOCKED
+12-23 07:00:35.211   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{77928d0 com.google.android.contacts/10153} BLOCKED
+12-23 07:00:36.232  4532  4561 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-23 07:00:42.372   518   569 I AppsFilter: interaction: PackageSetting{95e7f41 com.letterrush.game/10192} -> PackageSetting{f11e6bb com.google.android.contacts/10153} BLOCKED

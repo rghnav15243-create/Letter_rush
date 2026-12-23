@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.letterrush.game/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.letterrush.game/.MainActivity
+TotalTime: 1716
+WaitTime: 1724
+Complete
